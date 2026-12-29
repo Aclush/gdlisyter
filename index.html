@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080B12">
+<title>ONYX Demonlist — Your Level. Your Legacy.</title>
+<style>
+:root{--black:#080B12;--blue:#087BFF;--midnight:#172235;--white:#F3F6FF;--muted:#A9B7CC;--line:#26364d;--cyan:#35d7ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080b12ed;backdrop-filter:blur(14px);border-bottom:1px solid #1b2a40}.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-weight:1000;letter-spacing:2px}.mark{width:36px;height:36px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#06101e;clip-path:polygon(50% 0,100% 25%,85% 85%,50% 100%,15% 85%,0 25%)}nav{display:flex;gap:22px;color:var(--muted);font-size:12px;font-weight:800}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;border-radius:9px;background:var(--blue);border:1px solid #3193ff;color:white;font-weight:900;font-size:12px;cursor:pointer}
+.hero{padding:72px 0 52px;background:radial-gradient(ellipse at 78% 35%,#087bff30,transparent 34%),linear-gradient(130deg,#0c1422,#080b12 65%);border-bottom:1px solid #17263a}.eyebrow,.kicker{font-size:10px;letter-spacing:2px;color:#65b4ff;font-weight:900}.hero h1{font-size:clamp(42px,7vw,76px);line-height:.95;letter-spacing:-4px;margin:17px 0}.hero h1 span{color:var(--blue);text-shadow:0 0 30px #087bff66}.hero p{color:var(--muted);max-width:650px;line-height:1.7}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.secondary{background:#111c2c;border-color:#30445f}
+section{padding:55px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:22px}.heading h2{font-size:28px;margin:7px 0}.muted{color:var(--muted);font-size:13px}
+.tiers{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.tier{border:1px solid var(--line);border-radius:13px;padding:17px 13px;background:linear-gradient(145deg,#172235,#0c1421);cursor:pointer;transition:.2s;min-height:125px}.tier:hover,.tier.active{transform:translateY(-3px);border-color:var(--tier);box-shadow:0 8px 30px color-mix(in srgb,var(--tier) 18%,transparent)}.tier .num{font-size:11px;font-weight:900;color:var(--tier);letter-spacing:1px}.tier h3{font-size:13px;margin:12px 0 6px}.tier small{color:var(--muted);font-size:10px}
+.panel{border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#101a2a,#0c1320);padding:20px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:15px}input,select,textarea{background:#080f1b;color:var(--white);border:1px solid #2b405b;border-radius:8px;padding:11px 12px;font:inherit}input{flex:1;min-width:190px}table{width:100%;border-collapse:collapse;text-align:left}th{font-size:10px;letter-spacing:1px;color:#83a0c1;padding:12px;border-bottom:1px solid var(--line)}td{padding:15px 12px;border-bottom:1px solid #1c2a3c;font-size:13px}tbody tr:last-child td{border:0}.rank{color:#58aaff;font-weight:900}.level{font-weight:900}.creator{color:var(--muted)}.difficulty{font-size:10px;font-weight:900;padding:5px 8px;border-radius:5px;background:#102e50;color:#8bc8ff}.empty{text-align:center;color:var(--muted);padding:35px 12px;line-height:1.6}.empty b{display:block;color:white;margin-bottom:5px}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.rule{background:#101a2a;border:1px solid var(--line);border-radius:12px;padding:18px}.rule b{display:block;margin-bottom:7px}.rule p{color:var(--muted);font-size:12px;line-height:1.6;margin:0}
+.submitbox{background:linear-gradient(110deg,#0d1b30,#102b4d,#0c1728);border:1px solid #1e5da0;border-radius:15px;padding:25px;display:flex;justify-content:space-between;align-items:center;gap:20px}.submitbox p{color:#b9cbe1;line-height:1.6;font-size:13px;max-width:650px}
+footer{border-top:1px solid #1b2a40;padding:25px 0;color:#8293aa;font-size:11px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:850px){.tiers{grid-template-columns:repeat(2,1fr)}.rules{grid-template-columns:1fr 1fr}nav{display:none}}@media(max-width:560px){.tiers{grid-template-columns:1fr 1fr}.rules{grid-template-columns:1fr}.heading{align-items:start;flex-direction:column}.table-wrap{overflow:auto}table{min-width:560px}.submitbox{align-items:start;flex-direction:column}.hero{padding:55px 0 42px}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#"><span class="mark">O</span> ONYX <span style="font-size:10px;color:#7794b7">DEMONLIST</span></a><nav><a href="#lists">FIVE LISTS</a><a href="#rules">RULES</a><a href="#submit">SUBMIT</a></nav><a class="btn" href="#submit">SUBMIT A LEVEL</a></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">◆ COMMUNITY-DRIVEN GEOMETRY DASH</div><h1>YOUR LEVEL.<br><span>YOUR LEGACY.</span></h1><b>FIVE TIERS. ONE COMMUNITY.</b><p>Discover community-built challenges, compete across five difficulty tiers, and help shape the ONYX rankings. Every listed level is created by members of the community and reviewed before publication.</p><div class="hero-actions"><a class="btn" href="#lists">EXPLORE THE LISTS</a><a class="btn secondary" href="#submit">SUBMISSION RULES</a></div></div></section>
+<section id="lists"><div class="wrap"><div class="heading"><div><div class="kicker">CHOOSE YOUR CHALLENGE</div><h2>Five independent demonlists</h2><div class="muted">Select a tier to view its rankings.</div></div><div class="muted">Each tier has its own leaderboard.</div></div>
+<div class="tiers" id="tiers">
+<button class="tier active" data-tier="Easy Demon" style="--tier:#36C978"><span class="num">01 / TIER ONE</span><h3>EASY DEMON</h3><small>Start your legacy</small></button>
+<button class="tier" data-tier="Medium Demon" style="--tier:#168BFF"><span class="num">02 / TIER TWO</span><h3>MEDIUM DEMON</h3><small>Step it up</small></button>
+<button class="tier" data-tier="Hard Demon" style="--tier:#FF9C38"><span class="num">03 / TIER THREE</span><h3>HARD DEMON</h3><small>Push your limits</small></button>
+<button class="tier" data-tier="Insane Demon" style="--tier:#A66BFF"><span class="num">04 / TIER FOUR</span><h3>INSANE DEMON</h3><small>Advanced challenges</small></button>
+<button class="tier" data-tier="Extreme Demon" style="--tier:#F04455"><span class="num">05 / TIER FIVE</span><h3>EXTREME DEMON</h3><small>The ultimate test</small></button>
+</div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="panel"><div class="heading"><div><div class="kicker">CURRENT RANKINGS</div><h2 id="listTitle">Easy Demon List</h2></div><span class="muted" id="count">0 approved levels</span></div><div class="toolbar"><input id="search" type="search" placeholder="Search level or creator…" aria-label="Search levels"><select id="sort" aria-label="Sort order"><option value="rank">Rank: highest first</option><option value="name">Name: A–Z</option></select></div><div class="table-wrap"><table><thead><tr><th>RANK</th><th>LEVEL</th><th>CREATOR</th><th>DIFFICULTY</th><th>VERIFIER</th></tr></thead><tbody id="rows"></tbody></table></div><div class="empty" id="empty"><b>No levels published in this tier yet.</b>Be the first creator to submit a level for this list.</div></div></div></section>
+<section id="rules"><div class="wrap"><div class="heading"><div><div class="kicker">SUBMISSION REQUIREMENTS</div><h2>Five tiers. Fair reviews.</h2></div></div><div class="rules">
+<div class="rule"><b>01 · Correct tier</b><p>Select the matching Easy, Medium, Hard, Insane, or Extreme Demon category. Staff may request a tier change if the difficulty is misclassified.</p></div>
+<div class="rule"><b>02 · Community-made</b><p>Levels must be created by you or submitted with the creator's permission. Credit all creators and collaborators.</p></div>
+<div class="rule"><b>03 · Verification footage</b><p>Include clear, unedited footage of a legitimate completion, plus the verifier's Geometry Dash username.</p></div>
+<div class="rule"><b>04 · No cheating</b><p>Hacked completions, misleading edits, fabricated footage, and false records are not accepted.</p></div>
+<div class="rule"><b>05 · Staff review</b><p>ONYX staff review level details, footage, and difficulty before adding a level. Acceptance is not automatic.</p></div>
+<div class="rule"><b>06 · Respect the community</b><p>No stolen levels, harassment, spam, or repeated duplicate submissions. Follow staff instructions and appeal respectfully.</p></div>
+</div></div></section>
+<section id="submit"><div class="wrap"><div class="submitbox"><div><div class="kicker">MAKE YOUR MARK</div><h2>SUBMIT TO ONYX.</h2><p>Prepare your level name, Geometry Dash level ID, creator name, selected tier, verifier name, and verification video. Then submit through the ONYX Discord server for staff review.</p></div><a class="btn" href="https://discord.com/" target="_blank" rel="noopener">JOIN THE DISCORD ↗</a></div><p class="muted" style="font-size:11px;margin:10px 2px">Replace the placeholder Discord link with your server invite before publishing.</p></div></section>
+</main><footer><div class="wrap foot"><span><b style="color:#f3f6ff;letter-spacing:2px">ONYX</b> · YOUR LEVEL. YOUR LEGACY.</span><span>Community-run Geometry Dash demonlist. Not affiliated with RobTop Games.</span></div></footer>
+<script>
+// Add staff-approved levels below. The category must exactly match one of the five tier names.
+const levels = [
+ // {tier:"Easy Demon",rank:1,name:"Example Level",creator:"Creator",verifier:"Verifier"},
+ // {tier:"Extreme Demon",rank:1,name:"Example Extreme",creator:"Creator",verifier:"Verifier"}
+];
+let selected="Easy Demon";
+const rows=document.getElementById("rows"),empty=document.getElementById("empty");
+function safe(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function render(){
+ document.getElementById("listTitle").textContent=selected+" List";
+ const q=document.getElementById("search").value.toLowerCase();
+ let items=levels.filter(x=>x.tier===selected&&(x.name+" "+x.creator+" "+x.verifier).toLowerCase().includes(q));
+ if(document.getElementById("sort").value==="name")items.sort((a,b)=>a.name.localeCompare(b.name));else items.sort((a,b)=>a.rank-b.rank);
+ document.getElementById("count").textContent=items.length+" approved level"+(items.length===1?"":"s");
+ rows.innerHTML=items.map(x=>`<tr><td class="rank">#${safe(x.rank)}</td><td class="level">${safe(x.name)}</td><td class="creator">${safe(x.creator)}</td><td><span class="difficulty">${safe(x.tier)}</span></td><td>${safe(x.verifier)}</td></tr>`).join("");
+ empty.style.display=items.length?"none":"block";
+}
+document.querySelectorAll(".tier").forEach(b=>b.addEventListener("click",()=>{selected=b.dataset.tier;document.querySelectorAll(".tier").forEach(x=>x.classList.toggle("active",x===b));render();document.querySelector("#listTitle").scrollIntoView({block:"nearest",behavior:"smooth"});}));
+document.getElementById("search").addEventListener("input",render);document.getElementById("sort").addEventListener("change",render);render();
+</script></body></html>
